@@ -1,0 +1,32 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Kaipa Suma Bhargav Reddy",
+  "main": "index.html",
+  "scripts": {
+    "start": "start index.html",
+    "dev": "live-server",
+    "build": "echo 'Portfolio is static HTML, no build required'"
+  },
+  "keywords": [
+    "portfolio",
+    "web-development",
+    "full-stack",
+    "react",
+    "nodejs"
+  ],
+  "author": "Kaipa Suma Bhargav Reddy",
+  "license": "MIT",
+  "dependencies": {
+    "cloudinary": "^1.41.0",
+    "cloudinary-react": "^1.8.1"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1DS22CS099-SumaBhargavReddy/portfolio"
+  },
+  "homepage": "https://your-portfolio-url.com"
+}
